@@ -4,7 +4,19 @@ const uchiwaDescription =
 const fanlightDescription =
   "RIIZE OFFICIAL FANLIGHTを収納できるショルダーバッグです。ライブ会場への持ち運びはもちろん、普段使いにもおすすめです。";
 
-export const products = [
+type Product = {
+  id: number;
+  name: string;
+  image: string;
+  price: number;
+  category?: string;
+  soldOut?: boolean;
+  description?: string;
+  size?: string;
+  material?: string;
+};
+
+export const products: Product[] = [
   {
     id: 1,
     category: "RIIZE OFFICIAL MD",
@@ -138,8 +150,7 @@ export const products = [
     size: "約250×170×80mm",
     material: "ポリエステル・PVC・合金",
   },
-  ,
-{
+  {
   id: 13,
   name: "BIG UCHIWA",
   image: "/images/p3.jpg",
@@ -179,6 +190,6 @@ export const products = [
   name: "GROUP PHOTO SET_RIIZE",
   image: "/images/p8.jpg",
   price: 1850,
-},
-
+}
 ];
+

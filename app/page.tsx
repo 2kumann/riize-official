@@ -13,7 +13,7 @@ export default function Home() {
         </h2>
 
         <div className="grid grid-cols-2 gap-[2px] bg-[#d9d9d9]">
-          {products.map((product) => (
+          {products.filter((product) => product !== undefined).map((product) => (
             <ProductCard
               key={product.id}
               id={product.id}
